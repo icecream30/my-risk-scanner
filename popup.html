@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Trap Scanner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Trap Scanner</h2>
+    <p class="subtitle">Detect hidden fees & auto-renewals</p>
+    
+    <button id="scanBtn">Scan This Page</button>
+    
+    <div id="loader" class="hidden">Analyzing fine print...</div>
+    
+    <div id="result" class="hidden">
+      <div id="riskBadge" class="badge"></div>
+      <ul id="findingsList"></ul>
+    </div>
+  </div>
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
